@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#123d32">
+
+    <title>Hisnul Muslim - Fortress of the Muslim</title>
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Arabic and Urdu Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">☪</div>
+
+        <h1>Hisnul Muslim</h1>
+
+        <p>Fortress of the Muslim</p>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="container">
+
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+
+            <h2>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</h2>
+
+            <p>Your Daily Supplications</p>
+
+            <p class="subtitle">
+                Read • Listen • Remember Allah
+            </p>
+
+        </section>
+
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search duas..."
+                autocomplete="off"
+            >
+
+        </section>
+
+
+        <!-- Categories Section -->
+        <section class="categories">
+
+            <div class="section-heading">
+
+                <h2>Browse Categories</h2>
+
+                <div class="navigation-buttons">
+
+                    <button class="all-button" onclick="showCategory('all')">
+                        All Duas
+                    </button>
+                
+                    <button class="favourites-button" onclick="showFavourites()">
+                        ♥ My Favourites
+                    </button>
+                
+                </div>
+
+            </div>
+
+
+            <div class="category-grid">
+
+                <button onclick="showCategory('morning')">
+                    <span>🌅</span>
+                    Morning Adhkar
+                </button>
+
+                <button onclick="showCategory('evening')">
+                    <span>🌇</span>
+                    Evening Adhkar
+                </button>
+
+                <button onclick="showCategory('sleep')">
+                    <span>🌙</span>
+                    Before Sleeping
+                </button>
+
+                <button onclick="showCategory('prayer')">
+                    <span>🤲</span>
+                    After Prayer
+                </button>
+
+                <button onclick="showCategory('food')">
+                    <span>🍽️</span>
+                    Food and Drink
+                </button>
+
+                <button onclick="showCategory('travel')">
+                    <span>🧳</span>
+                    Travel
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Dua List Section -->
+        <section class="dua-section">
+
+            <h2>Supplications</h2>
+
+            <div id="duaList">
+
+                <p>Loading duas...</p>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Hisnul Muslim | Remember Allah Every Day
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+</body>
+
+</html>

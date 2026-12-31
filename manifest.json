@@ -1,0 +1,21 @@
+
+{
+    "id": "./",
+    "name": "Hisnul Muslim - Fortress of the Muslim",
+    "short_name": "Hisnul Muslim",
+    "description": "Read and listen to daily duas from Hisnul Muslim.",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f5f8f5",
+    "theme_color": "#14513e",
+    "icons": [
+        {
+            "src": "icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
